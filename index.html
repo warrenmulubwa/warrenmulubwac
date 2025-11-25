@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Warren's Professional Portfolio - Web Developer">
+    <title>Warren's Portfolio - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
+    
+</head>
+<body>
+    <!-- Login Page (index.html) -->
+    <div id="login-page">
+        <header>
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <i class="fas fa-laptop-code"></i>
+                        <span>Warren's Portfolio</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <div class="container">
+                <div class="login-container">
+                    <h2><i class="fas fa-lock"></i> Login to Your Account</h2>
+                    <form id="login-form">
+                        <div class="form-group">
+                            <label for="username">Username</label>
+                            <input type="text" id="username" placeholder="Enter your username">
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" placeholder="Enter your password">
+                        </div>
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="remember">
+                            <label for="remember">Remember me</label>
+                        </div>
+                        <button type="submit" class="btn">Login</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <footer> 
+    <p>&copy; 2025 Warren Mulubwa's Portfolio. All rights reserved.</p> 
+</footer> 
+
+    <script>
+        // Get Elements from the DOM
+        const loginForm = document.getElementById('login-form');
+        const usernameInput = document.getElementById('username');
+        const passwordInput = document.getElementById('password');
+
+        // Login Form Event Listener
+        loginForm.addEventListener('submit', function(event) {
+            // 1. Prevent the default form submission
+            event.preventDefault();
+
+            // 2. Get trimmed values from the input fields
+            const username = usernameInput.value.trim();
+            const password = passwordInput.value.trim();
+
+            // --- 3. Form Validation ---
+
+            // Check for empty fields
+            if (username === '' || password === '') {
+                alert('Username and Password fields cannot be empty.');
+                return; // Stop the function
+            }
+
+            // Check for username length
+            if (username.length < 4) {
+                alert('Username must be at least 4 characters long.');
+                return; // Stop the function
+            }
+
+            // Check for password length
+            if (password.length < 6) {
+                alert('Password must be at least 6 characters long.');
+                return; // Stop the function
+            }
+
+            // --- 4. Successful Login ---
+            // If all validation checks pass, redirect to the home page
+            alert('Login successful!');
+            window.location.href = 'home.html';
+        });
+    </script>
+
+    </body>
+    

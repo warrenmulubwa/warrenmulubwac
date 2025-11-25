@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Home page of the personal portfolio website.">
+    <title>Home - Personal Portfolio</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+    <header>
+         <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <i class="fas fa-laptop-code"></i>
+                        <span>Warren's Portfolio</span>
+                    </div>
+                    <nav>
+                        <ul>
+                            <li class="dropdown">
+                                <a href="#"><i class="fas fa-graduation-cap"></i> Academic Results <i class="fas fa-chevron-down"></i></a>
+                                <div class="dropdown-content">
+                                    <a href="year1.html"><i class="fas fa-calendar"></i> Year 1 Results</a>
+                                    <a href="year2.html"><i class="fas fa-calendar"></i> Year 2 Results</a>
+                                    <a href="year3.html"><i class="fas fa-calendar"></i> Year 3 Results</a>
+                                    <a href="year4.html"><i class="fas fa-calendar"></i> Year 4 Results</a>
+                                </div>
+                            </li>
+                            <li><a href="profile.html"><i class="fas fa-profile"></i>Profile</a></li>
+                            <li><a href="page1.html"><i class="fas fa-hobbies"></i>Hobbies</a></li>
+                            <li><a href="page2.html"><i class="fas fa-contacts"></i>Contact</a></li>
+                            <li><a href="index.html" id="logout-btn"><i class="fas fa-sign-out-alt"></i>Logout</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+
+    </header>
+
+   
+          <main class="container">
+        <section id="welcome-section">
+            <h1>Welcome, Warren Mulubwa!</h1>
+            <p id="date-time"></p>
+            <div class="profile-intro">
+                <img src="Warren's photo.jpg" alt="Profile Picture" class="profile-pic" style="width:45%">
+                <p>Hello! I'm <b>Warren Mulubwa</b>, a passionate web development student. This website is a showcase of my skills in HTML, CSS, and JavaScript as part of my coursework for BIT315. Here you can find my academic progress, personal interests, and more. Thanks for visiting!</p>
+            </div>
+
+        <section id="slideshow-section">
+            <h2>Project Showcase</h2>
+            <div class="slideshow-container">
+                <!-- Slides -->
+                <div class="slide fade">
+                    <img src="slide5.jpg" style="width:35%">
+                </div>
+                <div class="slide fade">
+                    <img src="slide1.jpg" style="width:35%">
+                </div>
+                <div class="slide fade">
+                    <img src="slide2.jpg" style="width:35%">
+                </div>
+                <div class="slide fade">
+                    <img src="slide3.jpg" style="width:35%">
+                </div>
+                <div class="slide fade">
+                    <img src="slide4.jpg" style="width:35%">
+                </div>
+                <!-- Navigation buttons -->
+                <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                <a class="next" onclick="plusSlides(1)">&#10095;</a>
+            </div>
+        </section>
+
+        <section id="video-guide">
+            <h2>Website Navigation Guide</h2>
+            <video controls width="100%" controls height="600">  
+                <source src="guide video.mp4" type="video/mp4">  
+            </video>
+        </section>
+    </main>
+
+    <footer> 
+    <p>&copy; 2025 Warren Mulubwa's Portfolio. All rights reserved.</p> 
+</footer> 
+
+    <script src="script.js"></script>
+</body>
+</html>
+
